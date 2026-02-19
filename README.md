@@ -1,5 +1,22 @@
 # resume-copilot
 
+## ❓ Frequently Asked Questions
+
+### Is this GitHub Copilot?
+
+**No.** This project is **Resume Copilot** — an open-source AI assistant for analyzing candidate resumes using local LLMs (Ollama) and vector search (pgvector). It is not affiliated with GitHub or GitHub Copilot.
+
+If you are looking for **GitHub Copilot** (GitHub's AI coding assistant for VS Code and other editors), please visit the official resources below:
+
+- **Setting up GitHub Copilot in VS Code:**  
+  https://docs.github.com/en/copilot/getting-started-with-github-copilot
+
+- **Managing your GitHub Copilot subscription / retrying a declined payment:**  
+  https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot  
+  https://github.com/settings/billing
+
+
+
 # How to run locally
 
 ## Prerequisites
